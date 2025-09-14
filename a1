@@ -1,0 +1,5 @@
+git clone https://github.com/Kartikgajjar95/Aeris-AI.git
+cd Aeris-AI
+python3 -m venv aeris
+source aeris/bin/activate  # Linux / Mac
+pip install -r backend/requirements.txt
